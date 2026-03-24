@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mouhamed Gaye — Portfolio</title>
+
+    <!-- Google Fonts : Poppins pour les titres, Roboto pour le texte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!--  EN-TÊTE ET NAVIGATION -->
+    <header>
+        <nav>
+            <a href="#accueil" class="logo">MG<span>.</span></a>
+
+            <!-- Checkbox cachée pour le hamburger -->
+            <input type="checkbox" id="menu-check" />
+
+            <!-- Label hamburger visible sur mobile -->
+            <label class="hamburger" for="menu-check">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Liens du menu -->
+            <ul class="menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#parcours">Parcours</a></li>
+                <li><a href="#media">Médias</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- SECTION HERO -->
+        <section id="accueil">
+            <div class="contenu">
+                <div class="hero-contenu">
+
+                    <div class="hero-badge">Étudiant en informatique</div>
+
+                    <h1 class="hero-nom">
+                        Mouhamed
+                        <span class="accent">Gaye</span>
+                    </h1>
+
+                    <p class="hero-sous-titre">
+                        Étudiant en <em>Licence Informatique</em> — ESTM Dakar
+                    </p>
+
+                    <p class="hero-texte">
+                        Passionné par la programmation, du code et la création d'interfaces.
+                        J'apprends chaque jour à transformer des idées en projet concrètes.
+                        Curieux, rigoureux et toujours prêt à relever de nouveaux défis.
+                    </p>
+
+                    <a href="#projets" class="hero-bouton">Voir mes projets →</a>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SECTION À PROPOS -->
+        <section id="apropos">
+            <div class="contenu">
+                <p class="sous-titre-section">- Qui suis-je</p>
+                <h2 class="titre-section ligne-section">À propos <span>de moi</span></h2>
+
+                <div class="apropos-grille">
+
+                    <!-- photo profil et infos -->
+                    <div class="col-photo">
+
+                        <div class="cadre-photo">
+
+                            <img src="./Picture/ma_photo.jpeg" width='230' height='230'
+                                alt="Photo de profil de mouhamedgaye" />
+                        </div>
+
+                        <!-- Infos académiques -->
+                        <div class="carte-infos">
+                            <h3>Infos académiques</h3>
+                            <div class="info-ligne">
+                                <span>Filière</span>
+                                <span>Génie logiciel et Adminitration Réseau</span>
+                            </div>
+                            <div class="info-ligne">
+                                <span>Université privé</span>
+                                <span>ESTM</span>
+                            </div>
+                            <div class="info-ligne">
+                                <span>Niveau</span>
+                                <span>Licence 1</span>
+                            </div>
+                            <div class="info-ligne">
+                                <span>Année</span>
+                                <span>2025 – 2026</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Description et compétences -->
+                    <div class="col-texte">
+
+                        <p>
+                            Je suis <strong>Mouhamed Gaye</strong>, étudiant en Licence Informatique
+                            à l'Ecole Supérieure de Technologie et de Management (ESTM) de Dakar. Ma passion pour
+                            <em>l'informatique</em>
+                            a
+                            commencé depuis mon entrer au collège.
+                        </p>
+                        <p>
+                            Mon objectif : maîtriser les technologies de l'Informatique pour créer des sites (web et
+                            mobile) et des logiciels
+                            <strong>utiles et accessibles</strong> à tous.
+                        </p>
+
+                        <p class="titre-comp">Mes compétences</p>
+
+                        <!-- Barres de progression des compétences -->
+                        <div class="comp">
+                            <div class="comp-info"><span>HTML5</span><span>70%</span></div>
+                            <div class="barre-fond">
+                                <div class="barre-remplie" style="width: 70%"></div>
+                            </div>
+                        </div>
+
+                        <div class="comp">
+                            <div class="comp-info"><span>CSS3</span><span>55%</span></div>
+                            <div class="barre-fond">
+                                <div class="barre-remplie" style="width: 55%"></div>
+                            </div>
+                        </div>
+
+                        <div class="comp">
+                            <div class="comp-info"><span>JavaScript</span><span>10%</span></div>
+                            <div class="barre-fond">
+                                <div class="barre-remplie" style="width: 10%"></div>
+                            </div>
+                        </div>
+
+                        <div class="comp">
+                            <div class="comp-info"><span>Algorithmique</span><span>60%</span></div>
+                            <div class="barre-fond">
+                                <div class="barre-remplie" style="width: 60%"></div>
+                            </div>
+                        </div>
+
+                        <div class="comp">
+                            <div class="comp-info"><span>Git / GitHub</span><span>45%</span></div>
+                            <div class="barre-fond">
+                                <div class="barre-remplie" style="width: 45%"></div>
+                            </div>
+                        </div>
+
+                        <div class="comp">
+                            <div class="comp-info"><span>Langage C</span><span>50%</span></div>
+                            <div class="barre-fond">
+                                <div class="barre-remplie" style="width: 50%"></div>
+                            </div>
+                        </div>
+
+                        <div class="comp">
+                            <div class="comp-info"><span>Python</span><span>35%</span></div>
+                            <div class="barre-fond">
+                                <div class="barre-remplie" style="width: 35%"></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- OUTILS -->
+        <section id="outils">
+            <div class="contenu">
+                <p class="sous-titre-section">-Outils & méthodes</p>
+                <h2 class="titre-section ligne-section">Ce que <span>j'utilise</span></h2>
+
+                <div class="deux-listes">
+
+                    <div class="liste-bloc">
+                        <h3>Technologies apprises</h3>
+                        <ul>
+                            <li>HTML5 — Structure et sémantique</li>
+                            <li>CSS3 — Mise en page et style</li>
+                            <li>JavaScript — Les bases</li>
+                            <li>Git &amp; GitHub</li>
+                            <li>Algorithmique</li>
+                            <li>Langage C</li>
+                            <li>Python</li>
+                        </ul>
+                    </div>
+
+                    <div class="liste-bloc">
+                        <h3>Mes priorités d'apprentissage</h3>
+                        <ol>
+                            <li><strong>Maîtriser HTML &amp; CSS</strong></li>
+                            <li><strong>JavaScript</strong> intermédiaire</li>
+                            <li><strong>Framework React</strong> — découverte</li>
+                            <li><strong>Base de données</strong> SQL</li>
+                            <li><strong>Python</strong> et <strong>PHP</strong></li>
+                            <li><strong>Stage</strong> professionnel 2026</li>
+                        </ol>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION PROJETS -->
+        <section id="projets">
+            <div class="contenu">
+                <p class="sous-titre-section">— Mes réalisations</p>
+                <h2 class="titre-section ligne-section">Projets & <span>Exercices</span></h2>
+
+                <div class="grille-projets">
+
+                    <!-- PROJET 1 -->
+                    <article class="projet">
+                        <div class="projet-image">
+                            <img src="./Picture/stade.png" alt="stade_abdoulaye-wade">
+                            <div class="projet-emoji">🌐</div>
+                        </div>
+                        <div class="projet-corps">
+                            <h3>Mon projet de présentation du stade</h3>
+                            <p>Le Stade Abdoulaye Wade aussi appelé Stade olympique de Diamniadio ou parfois Stade du
+                                Sénégal est une grande enceinte
+                                sportive moderne située à Diamniadio, au Sénégal, à environ 30 km au sud-est de Dakar.
+                            </p>
+                            <div class="badges">
+                                <span class="badge badge-html">HTML5</span>
+                                <span class="badge badge-css">CSS3</span>
+                            </div>
+                            <a href="https://mouhamedgaye.github.io/Stade_Abdoulaye_Wade/" class="lien-projet">📁Voir le
+                                Projet</a>
+                        </div>
+                    </article>
+
+                    <!-- PROJET 2 -->
+                    <article class="projet">
+                        <div class="projet-image">
+                            <img src="./Picture/sunu_maïga.png" alt="sunu_maïga">
+                            <div class="projet-emoji" style="background:linear-gradient(135deg,#ede9fe,#dbeafe);">🎨
+                            </div>
+                        </div>
+                        <div class="projet-corps">
+                            <h3>Page de profil CSS</h3>
+                            <p>Ce site est dedie a notre restaurant ou nous proposons des plats savoureux, prepares avec
+                                soin et passion.
+
+                                Decouvrez nos specialites, consultez la liste des plats et contactez-nous facilement
+                                pour passer commande ou obtenir des
+                                informations.</p>
+                            <div class="badges">
+                                <span class="badge badge-html">HTML5</span>
+                                <span class="badge badge-css">CSS3</span>
+                                <span class="badge badge-flex">Flexbox</span>
+                                <span class="badge badge-grid">Grid</span>
+                            </div>
+                            <a href="https://mouhamedgaye.github.io/Sunu_Maiga/" class="lien-projet">📁Voir le
+                                Projet</a>
+                        </div>
+                    </article>
+
+                    <!-- PROJET 3 -->
+                    <article class="projet">
+                        <div class="projet-image">
+                            <img src="./Picture/fruits_online.png" alt="fruits_online">
+                            <div class="projet-emoji" style="background:linear-gradient(135deg,#d1fae5,#cffafe);">📐
+                            </div>
+                        </div>
+                        <div class="projet-corps">
+                            <h3>Exercices Flexbox &amp; Grid</h3>
+                            <p>Bienvenue sur notre site de vente de produits 100% Sénégalais. Ici on vous propose
+                                plusieurs variétés de fruits frais et bonne
+                            </p>
+                            <div class="badges">
+                                <span class="badge badge-html">HTML5</span>
+                                <span class="badge badge-css">CSS3</span>
+                                <span class="badge badge-flex">Flexbox</span>
+                                <span class="badge badge-grid">Grid</span>
+                            </div>
+                            <a href="https://mouhamedgaye.github.io/Fruits_Online/" class="lien-projet">📁Voir le
+                                Projet</a>
+                        </div>
+                    </article>
+
+                    <!-- PROJET 4 -->
+                    <article class="projet">
+                        <div class="projet-image">
+                            <img src="./Picture/le bon coin.png" alt="mon-restaurant">
+                            <div class="projet-emoji" style="background:linear-gradient(135deg,#fef9c3,#fef3c7);">📋
+                            </div>
+                        </div>
+                        <div class="projet-corps">
+                            <h3>Mon restaurant</h3>
+                            <p>Bienvenue dans mon restaurant le bon coin ! Découvrez notre menu délicieux et savoureux à
+                                la sénégalaise.</p>
+                            <div class="badges">
+                                <span class="badge badge-html">HTML5</span>
+                                <span class="badge badge-css">CSS3</span>
+                            </div>
+                            <a href="#projets" class="lien-projet">📁Voir le Projet</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION PARCOURS -->
+        <section id="parcours">
+            <div class="contenu">
+                <p class="sous-titre-section">— Mon parcours</p>
+                <h2 class="titre-section ligne-section">Formation & <span>Étapes</span></h2>
+
+                <div class="timeline">
+
+                    <div class="etape">
+                        <div class="etape-date">2025 – 2026</div>
+                        <div class="etape-titre">Licence 1 en Génie Logiciel et Adminitration Réseau en cours.</div>
+                        <p>Obtention du Bac série S. Premiers pas en maths et logique, bases solides pour
+                            l'informatique.</p>
+                    </div>
+
+                    <div class="etape">
+                        <div class="etape-date">Octobre 2025</div>
+                        <div class="etape-titre">Admition à l'UIDT sur Campusen</div>
+                        <p>Admission à la Faculté des Sciences et Technologies de l'Université Iba Der Thiam de Thiès.
+                        </p>
+                    </div>
+
+                    <div class="etape">
+                        <div class="etape-date">2024 – 2025</div>
+                        <div class="etape-titre">Baccalauréat</div>
+                        <p>Obtention du Bac série S2 au Groupe Scolaire Serigne Sohibou Mbacké (G3S).</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION MEDIA -->
+        <section id="media">
+            <div class="contenu">
+                <p class="sous-titre-section">— Ressources</p>
+                <h2 class="titre-section ligne-section">Apprentissage <span>en vidéo</span></h2>
+
+                <div class="media-contenu">
+
+                    <div class="video-cadre">
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/4fCItHhoogQ?si=2oNTnFGcAIwYc5z1"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+
+                    <div class="media-texte">
+                        <h3>Tutoriels qui m'ont aidé</h3>
+                        <p>Cette vidéo de mon Professeur de developpement web <em>M. Chérif Diouf</em> fait partie des
+                            ressources qui m'ont aidé à comprendre les bases du HTML et du
+                            CSS durant le module.</p>
+                        <p>Je complète aussi avec la documentation qu'il nous a suggéré <em>MDN Web Docs</em> et les
+                            cours en docs words.</p>
+                        <br>
+                        <a href="https://developer.mozilla.org/fr/" target="_blank">📖 Voir le document→</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SECTION CONTACT -->
+        <section id="contact">
+            <div class="contenu">
+                <p class="sous-titre-section">— Restons en contact</p>
+                <h2 class="titre-section ligne-section">Me <span>contacter</span></h2>
+
+                <div class="contact-grille">
+
+                    <!-- Formulaire -->
+                    <form action="#" method="post">
+
+                        <div class="champ">
+                            <label for="nom">Nom complet</label>
+                            <input type="text" id="nom" name="nom" placeholder="Votre nom" />
+                        </div>
+
+                        <div class="champ">
+                            <label for="email">Adresse email</label>
+                            <input type="email" id="email" name="email" placeholder="exemple@email.com" />
+                        </div>
+
+                        <div class="champ">
+                            <label for="sujet">Sujet</label>
+                            <select id="sujet" name="sujet">
+                                <option value="">Veillez choisir un sujet</option>
+                                <option value="stage">Proposition de stage</option>
+                                <option value="collab">Collaboration</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+
+                        <div class="champ">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Votre message..."></textarea>
+                        </div>
+
+                        <button type="button" class="bouton-envoyer">Envoyer le message →</button>
+
+                    </form>
+
+                    <!-- Coordonnées -->
+                    <div class="liens-contact">
+                        <h3>Mes coordonnées</h3>
+
+                        <a href="https://gayemouhamed271@gmail.com" class="lien-contact" target="_blank">
+                            <div class="icone">✉️</div>
+                            <div>
+                                <strong>Email</strong>
+                                <span><span class="__cf_email__"
+                                        data-cfemail="97faf8e2e4e4f6b9f3fef6fbfbf8d7f2faf6fefbb9f4f8fa">gayemouhamed271@gmail.com</span></span>
+                            </div>
+                        </a>
+
+                        <a href="https://github.com/MouhamedGaye" class="lien-contact" target="_blank">
+                            <div class="icone">🐙</div>
+                            <div>
+                                <strong>GitHub</strong>
+                                <span>github.com/MouhamedGaye</span>
+                            </div>
+                        </a>
+
+                        <a href="https://linkedin.com/in/mouhamedgaye" class="lien-contact" target="_blank">
+                            <div class="icone">💼</div>
+                            <div>
+                                <strong>LinkedIn</strong>
+                                <span>linkedin.com/in/mouhamedgaye</span>
+                            </div>
+                        </a>
+
+                        <a href="tel:+221781348132" class="lien-contact">
+                            <div class="icone">📞</div>
+                            <div>
+                                <strong>Téléphone</strong>
+                                <span>+221 78 134 81 32</span>
+                            </div>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="contenu">
+            <div class="footer-interieur">
+
+                <div class="footer-nom">
+                    Mouhamed Gaye <span>— 2026</span>
+                </div>
+
+                <ul class="footer-liens">
+                    <li><a href="https://gayemouhamed271@gmail.com" target="_blank">Email</a></li>
+                    <li><a href="https://github.com/MouhamedGaye" target="_blank">GitHub</a></li>
+                    <li><a href="https://www.linkedin.com/in/mouhamed-gaye-1bab0a286" target="_blank">LinkedIn</a></li>
+                </ul>
+
+                <a href="#accueil" class="retour-haut">↑ Retour en haut</a>
+
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
